@@ -1,0 +1,1 @@
+function login(){let phone=document.getElementById('phone')?.value.trim();if(!phone||phone.length<10){alert('Enter valid mobile number');return}localStorage.setItem('frdoneyUser',phone);if(!localStorage.getItem('walletBalance'))localStorage.setItem('walletBalance','12500');window.location.href='home.html'}
